@@ -15,6 +15,7 @@ Only getters, no setters, so a flavour can't be changed after it's made.
 
 **Run:** Right-click `Flavour` > Run  
 **Output:**
+Vanilla costs 2000
 
 **Why private + no setter?**
 Private stops other code changing it by accident. No setter means once a flavour is made, its price can't be secretly changed later.
@@ -25,7 +26,8 @@ Private stops other code changing it by accident. No setter means once a flavour
 
 **Run:** Right-click `ServingMain` > Run  
 **Output:**
-Vanilla costs 2000
+Cone costs 3000
+Tub costs 7000
 
 **Why abstract?** If you tried `new Serving("Bowl")`, Java would stop you because there's no price to give it.
 **What if Tub has no price()?** IntelliJ says: "Tub must implement abstract method price()".
